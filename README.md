@@ -1,12 +1,22 @@
-# ripetuto
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="ripetuto — Reverse Engineer &amp; Full-Stack Developer" />
+</p>
 
-I build systems software in **C++** and backend services in **Go**. I like tracing requests from the browser to the database to see where the time goes.
+<p align="center">
+  I reverse engineer native binaries with <strong>C++</strong>.<br />
+  I build frontends in <strong>JavaScript</strong> and backend services with <strong>Node.js</strong> and <strong>Python</strong>.
+</p>
 
-## Web stack
+<h2 align="center">💻 Tech stack</h2>
 
-```text
-JavaScript  →  Cloudflare  →  Nginx  →  Go   →  MySQL
-Browser        Edge           Proxy     API     Database
-```
+<p align="center">
+  <img src="./stack.svg" width="100%" alt="C++, JavaScript, Node.js, Python, MySQL, Docker, NGINX and Cloudflare" />
+</p>
 
-I use **Python** to automate repetitive tasks and **Docker** to run services locally.
+<p align="center">
+  <a href="https://github.com/ripetuto?tab=repositories"><strong>Repositories</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/ripetuto#js-contribution-activity"><strong>Activity</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/ripetuto?tab=stars"><strong>Stars</strong></a>
+</p>
